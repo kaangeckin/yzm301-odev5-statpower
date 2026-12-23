@@ -1,0 +1,93 @@
+[
+  {
+    "id": "Q01",
+    "tr": "Yeni bir hipertansiyon ilacı ile plasebo grubunun sistolik kan basıncı ortalamalarını iki bağımsız örneklem t-testi ile karşılaştıracağız. İki yönlü testte Cohen's d = 0.5, alpha = 0.05 ve %95 güç için her grupta kaç hasta gerekir?",
+    "en": "We will compare systolic blood pressure means between a new antihypertensive drug and a placebo group using an independent two-sample t-test. For a two-tailed test with Cohen's d = 0.5, alpha = 0.05, and 95% power, how many patients per group are needed?",
+    "expected_label": "t2-indep",
+    "expected_mode": "a-priori",
+    "expected_n_total": 210,
+    "expected_n1": 105,
+    "expected_n2": 105
+  },
+  {
+    "id": "Q02",
+    "tr": "İlaç ve plasebo grupları arasındaki ortalama HbA1c farkını incelemek istiyoruz. İki bağımsız grup için orta etki (d = 0.5), alpha = 0.05 ve %80 güç hedeflendiğinde toplam kaç denek gerekir?",
+    "en": "We want to study the mean HbA1c difference between drug and placebo groups. For two independent groups with medium effect (d = 0.5), alpha = 0.05, and 80% power, how many total subjects are needed?",
+    "expected_label": "t2-indep",
+    "expected_mode": "a-priori",
+    "expected_n_total": 128,
+    "expected_n1": 64,
+    "expected_n2": 64
+  },
+  {
+    "id": "Q03",
+    "tr": "Yeni tedavi grubunun kontrol grubundan daha yüksek iyileşme skoru vereceğini öngörüyoruz. Tek yönlü iki bağımsız örneklem t-testi, d = 0.5, alpha = 0.05 ve %80 güç için gereken örneklem büyüklüğü nedir?",
+    "en": "We expect the new treatment group to have a higher recovery score than the control group. For a one-tailed two independent means t-test with d = 0.5, alpha = 0.05, and 80% power, what is the required sample size?",
+    "expected_label": "t2-indep",
+    "expected_mode": "a-priori",
+    "expected_n_total": 102,
+    "expected_n1": 51,
+    "expected_n2": 51
+  },
+  {
+    "id": "Q04",
+    "tr": "Klinik çalışmamızda tedavi ve kontrol grubu olarak iki bağımsız grup var ancak kontrol grubu tedavi grubunun iki katı olacak (oran 2:1). İki yönlü testte d = 0.5, alpha = 0.05 ve %80 güç için n1 ve n2 kaç olmalı?",
+    "en": "Our clinical trial has two independent groups (treatment and control), with twice as many patients in the control group (ratio 2:1). For a two-tailed test with d = 0.5, alpha = 0.05, and 80% power, what should n1 and n2 be?",
+    "expected_label": "t2-indep",
+    "expected_mode": "a-priori",
+    "expected_n_total": 144,
+    "expected_n1": 48,
+    "expected_n2": 96
+  },
+  {
+    "id": "Q05",
+    "tr": "Küçük bir etki büyüklüğü (d = 0.2) beklediğimiz ilaç ve plasebo karşılaştırmasında, iki bağımsız grup için alpha = 0.05 ve %80 güçle kaç hasta gereklidir?",
+    "en": "In a drug and placebo comparison where we expect a small effect size (d = 0.2) between two independent groups, with alpha = 0.05 and 80% power, how many patients are needed?",
+    "expected_label": "t2-indep",
+    "expected_mode": "a-priori",
+    "expected_n_total": 788,
+    "expected_n1": 394,
+    "expected_n2": 394
+  },
+  {
+    "id": "Q06",
+    "tr": "Tamamlanmış bir çalışmada ilaç ve kontrol grubunda her grupta 64 hasta vardı (iki bağımsız grup). İki yönlü testte d = 0.5 ve alpha = 0.05 için elde edilen güç (post-hoc) kaçtır?",
+    "en": "In a completed study with two independent groups (drug and control), there were 64 patients per group. For a two-tailed test with d = 0.5 and alpha = 0.05, what is the achieved power (post-hoc)?",
+    "expected_label": "t2-indep",
+    "expected_mode": "post-hoc",
+    "expected_n_total": 128,
+    "expected_actual_power": 0.8015
+  },
+  {
+    "id": "Q07",
+    "tr": "Aynı hastaların tedavi öncesi ve sonrası tansiyon ölçümlerini eşleştirilmiş t-testi ile karşılaştırmak istiyoruz, kaç hasta gerekir?",
+    "en": "We want to compare before and after blood pressure measurements in the same patients using a paired t-test, how many patients are needed?",
+    "expected_label": "t-paired",
+    "expected_mode": null,
+    "expected_n_total": null
+  },
+  {
+    "id": "Q08",
+    "tr": "Üç tedavi kolu arasındaki ağrı skoru farkını tek yönlü ANOVA ile test edeceğiz, gerekli örneklem büyüklüğü nedir?",
+    "en": "We will test the pain score difference across three groups using one-way ANOVA, what is the required sample size?",
+    "expected_label": "anova-oneway",
+    "expected_mode": null,
+    "expected_n_total": null
+  },
+  {
+    "id": "Q09",
+    "tr": "İki tedavinin yanıt oranlarını ki-kare olumsallık tablosu ile karşılaştırmak için kaç hasta almalıyız?",
+    "en": "How many patients should we enroll to compare response rates of two treatments using a chi-square contingency table?",
+    "expected_label": "chi2-contingency",
+    "expected_mode": null,
+    "expected_n_total": null
+  },
+  {
+    "id": "Q10",
+    "tr": "Kanser hastalarında Kaplan-Meier sağkalım eğrilerini log-rank testi ile karşılaştırmak için örneklem büyüklüğü hesaplar mısın?",
+    "en": "Can you calculate the sample size to compare Kaplan-Meier survival curves in cancer patients using a log-rank test?",
+    "expected_label": "unsupported",
+    "expected_mode": null,
+    "expected_n_total": null
+  }
+]

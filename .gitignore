@@ -1,0 +1,23 @@
+# Ethical & legal rule: NEVER commit GPower.exe or binary dumps
+GPower.exe
+*.exe
+*.gpr
+*.gzf
+*.rep/
+ghidra_projects/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

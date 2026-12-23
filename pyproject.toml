@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "statpower"
+version = "1.0.0"
+description = "Clean-room statistical power analysis engine, CLI (gpower-clone), MCP server, and clinical AI agent."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "scipy>=1.11.0",
+]
+
+[project.scripts]
+gpower-clone = "statpower.cli:main"
+statpower-mcp = "statpower.mcp_server:serve_stdio"
+
+[tool.setuptools.packages.find]
+where = ["src"]
