@@ -112,6 +112,14 @@ python eval/run_eval.py
 
 Sonuçlar [`eval/benchmark_report.md`](eval/benchmark_report.md) ve araç çağrı kayıtları [`eval/tool_call_logs.jsonl`](eval/tool_call_logs.jsonl) dosyalarına yazılır.
 
+### 4. Opsiyonel Yerel Web Arayüzü
+
+Aynı motoru ve MCP ajanını tarayıcıdan etkileşimli test etmek için:
+```bash
+python -m statpower.web
+# Tarayıcıda: http://127.0.0.1:8055
+```
+
 ---
 
 ## Testleri Çalıştırma
